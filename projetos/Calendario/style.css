@@ -9,7 +9,7 @@ body {
   margin: 0;
   width: 100vw;
   height: 100vh;
-    display: flex;             
+  display: flex;             
   justify-content: center;   
   align-items: center;
   user-select: none;
@@ -47,11 +47,9 @@ select {
     align-items: center;
     gap: 0.625rem;
     padding: 0.25rem 0.625rem;
-
     border-radius: 6.25rem;
     border: 1px solid #C079FF;
     background: rgba(210, 164, 255, 0.4);
-
     color: white;
     font-family: "Pixelify Sans";
     font-size: 1rem;
@@ -68,11 +66,11 @@ select {
     gap: 0.35rem;
     width: 11.75rem;
     height: 12rem;
-      padding-top: 0.6rem;
-  background-image: url(assets/inner-frame-bg.png);
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center;
+    padding-top: 0.6rem;
+    background-image: url(assets/inner-frame-bg.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
 }
 
 #dia{
@@ -84,8 +82,8 @@ select {
     font-size: 4.5rem;
     font-style: normal;
     font-weight: 400;
-      padding-left: 0.25rem;
-      margin-left: 0.25rem;
+    padding-left: 0.25rem;
+    margin-left: 0.25rem;
     line-height: 1; 
     letter-spacing: 0.15rem;
     display: flex;
@@ -104,7 +102,7 @@ select {
     font-size: 1.5rem;
     font-style: normal;
     font-weight: 400;
-      padding-left: 0.3rem;
+    padding-left: 0.3rem;
     letter-spacing: 0.3rem;
     width: 8.125rem;
     display: flex;
@@ -119,7 +117,7 @@ select {
     font-size: 1.2rem;
     font-style: normal;
     font-weight: 400;
-      padding-left: 0.3rem;
+    padding-left: 0.3rem;
     letter-spacing: 0.3rem;
     width: 8.125rem;
     display: flex;

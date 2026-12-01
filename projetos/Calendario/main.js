@@ -10,7 +10,7 @@ function createWindow() {
     frame: false, 
     transparent: true,
     webPreferences: {
-      contextIsolation: true
+    contextIsolation: true
     }
   });
 
