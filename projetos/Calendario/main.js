@@ -3,7 +3,7 @@ const { app, BrowserWindow } = require("electron");
 function createWindow() {
   const win = new BrowserWindow({
     width: 214,
-    height: 228,
+    height: 248,
     resizable: false,
     maximizable: false,
     fullscreenable: false,

@@ -66,8 +66,8 @@ select {
     justify-content: center;
     align-items: center;
     gap: 0.35rem;
-    width: 11.25rem;
-    height: 10.0625rem;
+    width: 11.75rem;
+    height: 12rem;
       padding-top: 0.6rem;
   background-image: url(assets/inner-frame-bg.png);
   background-size: cover;
@@ -110,7 +110,21 @@ select {
     display: flex;
     justify-content: center;
 }
-
+#semana{
+    color: rgb(210, 118, 220);
+    text-align: center;
+    -webkit-text-stroke-width: 1px;
+    -webkit-text-stroke-color: #B58CD9;
+    font-family: "Pixelify Sans";
+    font-size: 1.2rem;
+    font-style: normal;
+    font-weight: 400;
+      padding-left: 0.3rem;
+    letter-spacing: 0.3rem;
+    width: 8.125rem;
+    display: flex;
+    justify-content: center;
+}
 #horario{
     color: rgb(85, 58, 89);
     text-align: center;
